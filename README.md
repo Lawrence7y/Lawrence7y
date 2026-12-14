@@ -2,6 +2,7 @@
 
 Windows 原生轻量工具、AI Agent 工程与音视频自动化方向的开发者。
 偏好小而快的原生程序，以及能把重复劳动真正省掉的自动化管线。
+邮箱：16630785277@163.com
 
 ## 主力项目
 
@@ -9,9 +10,11 @@ Windows 原生轻量工具、AI Agent 工程与音视频自动化方向的开发
 
 多直播间同时录制与切片：多视角同步预览、一键标记对齐、批量导出。
 
-`Python` · `PySide6` · `FFmpeg` · Windows 桌面端
+`Electron + React + TypeScript` · `Python` · `FFmpeg` · Windows 桌面端
 
-<img src="assets/lsc.png" width="820" alt="LSC 工作台：多视角预览与时间线标记">
+<img src="assets/lsc.png" width="820" alt="LSC 工作台：直播预览、实时录制与 AI 持续分析">
+
+[GitHub Releases](https://github.com/Lawrence7y/LSC/releases) · [源码](https://github.com/Lawrence7y/LSC)
 
 ### [BrickKit](https://github.com/Lawrence7y/brickkit)
 
@@ -25,9 +28,11 @@ Windows 原生轻量工具、AI Agent 工程与音视频自动化方向的开发
 
 ### [BtBatteryBar](https://github.com/Lawrence7y/bt-battery-bar)
 
-在 Windows 任务栏直接查看蓝牙 / 2.4G 设备的剩余电量，单文件 0.4 MB，无运行时依赖。
+在 Windows 任务栏直接查看蓝牙 / 2.4G 设备的剩余电量，单文件约 0.5 MB（533 KB），无运行时依赖。
 
 `Rust` · `Win32` · `WinRT GATT`
+
+<img src="assets/btbatterybar.png" width="660" alt="BtBatteryBar：任务栏内的设备电量条（EDIFIER W820NB 5% / Xbox 手柄）">
 
 [Microsoft Store](https://apps.microsoft.com/detail/9P6547H7G37P) · [源码](https://github.com/Lawrence7y/bt-battery-bar)
 
