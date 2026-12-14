@@ -12,9 +12,11 @@ Windows 原生轻量工具、AI Agent 工程与音视频自动化方向的开发
 
 `Electron + React + TypeScript` · `Python` · `FFmpeg` · Windows 桌面端
 
-<img src="assets/lsc.png" width="820" alt="LSC 工作台：直播预览、实时录制与 AI 持续分析">
+[![LSC 动态预览，点击下载《一个回合，四路视角》](https://raw.githubusercontent.com/Lawrence7y/LSC/main/docs/images/lsc-four-views.webp)](https://github.com/Lawrence7y/LSC/releases/download/v1.5.3/LSC-Four-Views-1080p60.mp4)
 
-[GitHub Releases](https://github.com/Lawrence7y/LSC/releases) · [源码](https://github.com/Lawrence7y/LSC)
+[**下载演示片《一个回合，四路视角》**](https://github.com/Lawrence7y/LSC/releases/download/v1.5.3/LSC-Four-Views-1080p60.mp4) · 45 秒 · 1080p 60 帧 · 160 MiB
+
+[GitHub Releases](https://github.com/Lawrence7y/LSC/releases) · [源码](https://github.com/Lawrence7y/LSC) · [工作台截图](assets/lsc.png) · [演示说明与素材来源](https://github.com/Lawrence7y/LSC#一个回合四路视角)
 
 ### [BrickKit](https://github.com/Lawrence7y/brickkit)
 
