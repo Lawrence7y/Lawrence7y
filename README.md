@@ -1,42 +1,45 @@
 # Lawrence7y
 
-Windows 原生轻量工具、AI Agent 工程与音视频自动化方向的开发者。
-偏好小而快的原生程序，以及能把重复劳动真正省掉的自动化管线。
-邮箱：16630785277@163.com
+**正在求职 · 北京**　AI 产品经理 / 产品助理、AI 应用评测
 
-## 主力项目
+2026 届信息与计算科学本科毕业生。我喜欢把自己遇到的麻烦做成工具，尤其关注自动化出错时，用户怎么发现问题、怎么改。下面是我独立开发的三款作品，其中两款已上架 Microsoft Store。
 
-### [LSC · Live Stream Clipper](https://github.com/Lawrence7y/LSC)
+欢迎联系我聊岗位或项目：[16630785277@163.com](mailto:16630785277@163.com)
 
-多直播间同时录制与切片：多视角同步预览、一键标记对齐、批量导出。
+## 作品一览
 
-`Electron + React + TypeScript` · `Python` · `FFmpeg` · Windows 桌面端
+| 项目 | 解决的问题 | 体验 |
+| --- | --- | --- |
+| [LSC](https://github.com/Lawrence7y/LSC) | 剪辑同一回合时，怎样让四路直播画面对齐？ | [动态预览](https://github.com/Lawrence7y/LSC#一个回合四路视角) · [微软商店](https://apps.microsoft.com/detail/9NQWM5KPRWF1) |
+| [BrickKit](https://github.com/Lawrence7y/brickkit) | 照片还原的积木模型看起来很像，零件真的连得上吗？ | [旋转模型](https://lawrence7y.github.io/brickkit/) · [翻看图纸](https://lawrence7y.github.io/brickkit/#view=book) |
+| [BtBatteryBar](https://github.com/Lawrence7y/bt-battery-bar) | 耳机、键盘和鼠标还剩多少电？ | [微软商店](https://apps.microsoft.com/detail/9P6547H7G37P) |
 
-[![LSC 动态预览，点击下载《一个回合，四路视角》](https://raw.githubusercontent.com/Lawrence7y/LSC/main/docs/images/lsc-four-views.webp)](https://github.com/Lawrence7y/LSC/releases/download/v1.5.3/LSC-Four-Views-1080p60.mp4)
+## LSC · 多视角直播切片
 
-[**下载演示片《一个回合，四路视角》**](https://github.com/Lawrence7y/LSC/releases/download/v1.5.3/LSC-Four-Views-1080p60.mp4) · 45 秒 · 1080p 60 帧 · 160 MiB
+比赛直播经常相差几秒。LSC 用音频计算时间差，只在主视角识别《无畏契约》的回合边界，再同步到其他视角。剪辑师可以逐条确认、微调，最后批量导出视频或剪映草稿。
 
-[GitHub Releases](https://github.com/Lawrence7y/LSC/releases) · [源码](https://github.com/Lawrence7y/LSC) · [工作台截图](assets/lsc.png) · [演示说明与素材来源](https://github.com/Lawrence7y/LSC#一个回合四路视角)
+[![LSC 多房间工作台](assets/lsc.png)](https://github.com/Lawrence7y/LSC#一个回合四路视角)
 
-### [BrickKit](https://github.com/Lawrence7y/brickkit)
+[查看源码与演示](https://github.com/Lawrence7y/LSC)　`Electron` `React` `Python` `FFmpeg`
 
-把乐高实物模型的多角度照片，整理成可交互的 3D 拼装演示、爆炸图与乐高风格拼装图纸。
+## BrickKit · 积木重建与评测
 
-`TypeScript / Node` · 单文件 Web 查看器 · 39 工具 MCP Server
+我把“还原得像不像”拆成了几个能分别验证的问题：零件选对了吗？位置对吗？连接关系对吗？工具会检查碰撞与悬空，也可以在浏览器里逐层查看模型和拼装步骤。
 
-<img src="assets/brickkit.png" width="820" alt="BrickKit：完整模型、分层爆炸图与屋顶安装图纸">
+[![BrickKit 模型、爆炸图与拼装步骤](assets/brickkit.png)](https://lawrence7y.github.io/brickkit/)
 
-[在线演示](https://lawrence7y.github.io/brickkit/) · [拼装图纸](https://lawrence7y.github.io/brickkit/#view=book) · [示例：60239 警车](https://lawrence7y.github.io/brickkit/60239.html)
+[查看评测方法](https://github.com/Lawrence7y/brickkit#如何判断还原效果)　`Node.js` `MCP` `LDraw`
 
-### [BtBatteryBar](https://github.com/Lawrence7y/bt-battery-bar)
+## BtBatteryBar · 任务栏外设电量
 
-在 Windows 任务栏直接查看蓝牙 / 2.4G 设备的剩余电量，单文件约 0.5 MB（533 KB），无运行时依赖。
+把常用设备的电量放在 Windows 任务栏里。空间紧张时可以只显示电池图标，悬停查看设备名称。程序在本地运行，单文件约 533 KB。
 
-`Rust` · `Win32` · `WinRT GATT`
+[![任务栏中的耳机和手柄电量](assets/btbatterybar.png)](https://github.com/Lawrence7y/bt-battery-bar)
 
-<img src="assets/btbatterybar.png" width="660" alt="BtBatteryBar：任务栏内的设备电量条（EDIFIER W820NB 5% / Xbox 手柄）">
+[查看设备兼容性](https://github.com/Lawrence7y/bt-battery-bar#设备兼容性)　`Rust` `Win32` `WinRT`
 
-[Microsoft Store](https://apps.microsoft.com/detail/9P6547H7G37P) · [源码](https://github.com/Lawrence7y/bt-battery-bar)
+<details>
+<summary>其他工具与早期项目</summary>
 
 ## 其他可用工具
 
@@ -51,3 +54,5 @@ Windows 原生轻量工具、AI Agent 工程与音视频自动化方向的开发
 - **[dsh-harness-pilot](https://github.com/Lawrence7y/dsh-harness-pilot)** — 早期为 DeepSeek Harness 补齐外部 Agent Harness 编排能力；DSH 0.2.2+ 原生支持 Claude Code / Codex / ACP 子代理后，完成阶段性验证并归档。
 - **[dsh-harness-leader-preset](https://github.com/Lawrence7y/dsh-harness-leader-preset)** — 上述项目的配套编排预设。
 - **[jianying](https://github.com/Lawrence7y/jianying)** · **[buddy-Qoder-Switch](https://github.com/Lawrence7y/buddy-Qoder-Switch)** — 早期剪辑工作台与账号切换工具原型。
+
+</details>
