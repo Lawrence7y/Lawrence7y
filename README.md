@@ -21,7 +21,7 @@
 
 | 项目 | 解决的核心问题 | 关键验证数据 / 亮点 | 立即体验 |
 | :--- | :--- | :--- | :--- |
-| **[BrickKit](https://github.com/Lawrence7y/brickkit)** | 照片还原的乐高模型“看起来像”，零件真的连得上吗？ | 39 个 MCP 原子工具 · 4,714 种零件几何校验 · `eval-gt` 防作弊门禁 · 人机协同审核 | [3D 交互演示](https://lawrence7y.github.io/brickkit/) · [拼装图纸](https://lawrence7y.github.io/brickkit/#view=book) · [评测方法](https://github.com/Lawrence7y/brickkit#如何判断还原效果) |
+| **[BrickKit](https://github.com/Lawrence7y/brickkit)** | 照片还原的乐高模型“看起来像”，零件真的连得上吗？ | 39 个 MCP 原子工具 · 4,714 种零件校验 · 实拍飞行器 V5（106 件 / 7 处联动 · 六视角比对 **0.8914**） | [飞行器 3D](https://lawrence7y.github.io/brickkit/) · [86 步图纸](https://lawrence7y.github.io/brickkit/#view=book) · [四翼机甲 C3](https://lawrence7y.github.io/brickkit/mecha.html) |
 | **[LSC](https://github.com/Lawrence7y/LSC)** | 剪辑多视角直播同一回合时，如何低成本对齐并批量切片？ | Store **21.5K 曝光 / 153 安装** · 近 30 天安装成功率 **100%** · 峰值周转化 **6.89%** | [微软商店](https://apps.microsoft.com/detail/9NQWM5KPRWF1) · [动态预览](https://github.com/Lawrence7y/LSC#一个回合四路视角) · [产品取舍](https://github.com/Lawrence7y/LSC#为什么这样设计产品取舍与分发验证) |
 | **[BtBatteryBar](https://github.com/Lawrence7y/bt-battery-bar)** | 无线耳机、键鼠和手柄还剩多少电，能否无感常驻查看？ | Store **3.69K 曝光 / 678 安装** · **18.84%** 自然转化率 · **100%** 安装成功率 · 单文件 533 KB | [微软商店](https://apps.microsoft.com/detail/9P6547H7G37P) · [设备兼容](https://github.com/Lawrence7y/bt-battery-bar#设备兼容性) · [设计取舍](https://github.com/Lawrence7y/bt-battery-bar#设计取舍与商店表现) |
 
@@ -37,9 +37,9 @@
 
 - **核心产品取舍**：评估消费级 3D/LiDAR 扫描后主动改用高清 RGB 视觉输入；承认端到端连接还原存在遮挡上界，通过**确定性碰撞/悬空门禁 + 人机协同真值锁**落地可用闭环。
 
-[![BrickKit 模型、爆炸图与拼装步骤](assets/brickkit.png)](https://lawrence7y.github.io/brickkit/)
+[![BrickKit 红黄双翼飞行器 V5：实拍照片 → 3D 重建 → 爆炸拆解 → 拼装图纸](assets/brickkit.png)](https://lawrence7y.github.io/brickkit/)
 
-🔗 [在线 3D 体验](https://lawrence7y.github.io/brickkit/) · [查看评测方法与限制](https://github.com/Lawrence7y/brickkit#如何判断还原效果) · [GitHub 仓库](https://github.com/Lawrence7y/brickkit)　`Node.js` `Three.js` `MCP` `LDraw` `Eval`
+🔗 [在线体验 · 红黄双翼飞行器 V5](https://lawrence7y.github.io/brickkit/) · [四翼机甲 C3](https://lawrence7y.github.io/brickkit/mecha.html) · [86 步拼装图纸](https://lawrence7y.github.io/brickkit/#view=book) · [查看评测方法](https://github.com/Lawrence7y/brickkit#如何判断还原效果)　`Node.js` `Three.js` `MCP` `LDraw` `Eval`
 
 ---
 
